@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+data/
+backups/
+*.log
+research/*.pdf
+research/reference_evidence.jsonl
+research/source_catalog_check.json
+research/url_check_*.json
+research/url_bad_get_*.json
+research/wiki-api*.log

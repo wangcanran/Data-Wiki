@@ -1,0 +1,11 @@
+*
+!app.py
+!database.py
+!migrate_sqlite.py
+!upgrade_classification.py
+!schema.sql
+!requirements.txt
+!catalog.json
+!expert_hierarchy.json
+!static/
+!static/**

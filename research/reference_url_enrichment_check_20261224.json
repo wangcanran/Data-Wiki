@@ -1,0 +1,314 @@
+[
+  {
+    "url": "http://kjs.mof.gov.cn/zhengcefabu/202308/t20230821_3903354.htm",
+    "status": 200,
+    "final_url": "http://kjs.mof.gov.cn/zhengcefabu/202308/t20230821_3903354.htm",
+    "bytes": 15293
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/data_at_rest",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/data_at_rest",
+    "bytes": 45633
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/data_in_transit",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/data_in_transit",
+    "bytes": 45657
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/dataset",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/dataset",
+    "bytes": 45369
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/large_language_model",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/large_language_model",
+    "bytes": 45487
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/machine_learning",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/machine_learning",
+    "bytes": 47680
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/personally_identifiable_information",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/personally_identifiable_information",
+    "bytes": 60195
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/raw_data",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/raw_data",
+    "bytes": 44294
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/trusted_execution_environment",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/glossary/term/trusted_execution_environment",
+    "bytes": 47776
+  },
+  {
+    "url": "https://csrc.nist.gov/pubs/sp/800/188/final",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/pubs/sp/800/188/final",
+    "bytes": 51770
+  },
+  {
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "status": 200,
+    "final_url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "bytes": 57113
+  },
+  {
+    "url": "https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/",
+    "status": 200,
+    "final_url": "https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/",
+    "bytes": 331951
+  },
+  {
+    "url": "https://doi.org/10.1007/s00778-015-0389-y",
+    "status": 200,
+    "final_url": "https://link.springer.com/10.1007/s00778-015-0389-y",
+    "bytes": 3038
+  },
+  {
+    "url": "https://doi.org/10.1007/s00778-022-00775-9",
+    "status": 200,
+    "final_url": "https://link.springer.com/10.1007/s00778-022-00775-9",
+    "bytes": 3038
+  },
+  {
+    "url": "https://doi.org/10.1038/sdata.2016.18",
+    "status": 200,
+    "final_url": "https://www.nature.com/articles/sdata201618",
+    "bytes": 449951
+  },
+  {
+    "url": "https://doi.org/10.1098/rsta.2016.0360",
+    "status": 403,
+    "final_url": "https://royalsocietypublishing.org/rsta/article/115172",
+    "bytes": 5126
+  },
+  {
+    "url": "https://doi.org/10.1109/TKDE.2019.2946162",
+    "status": 202,
+    "final_url": "https://ieeexplore.ieee.org/document/8862913/",
+    "bytes": 0
+  },
+  {
+    "url": "https://doi.org/10.1145/1281192.1281309",
+    "status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/1281192.1281309",
+    "bytes": 5127
+  },
+  {
+    "url": "https://doi.org/10.1145/1366102.1366103",
+    "status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/1366102.1366103",
+    "bytes": 5127
+  },
+  {
+    "url": "https://doi.org/10.1145/2588555.2610509",
+    "status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/2588555.2610509",
+    "bytes": 5123
+  },
+  {
+    "url": "https://doi.org/10.1145/3298981",
+    "status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/3298981",
+    "bytes": 5094
+  },
+  {
+    "url": "https://doi.org/10.1145/3418896",
+    "status": 403,
+    "final_url": "https://dl.acm.org/doi/10.1145/3418896",
+    "bytes": 5096
+  },
+  {
+    "url": "https://doi.org/10.1186/s40537-019-0197-0",
+    "status": 200,
+    "final_url": "https://link.springer.com/article/10.1186/s40537-019-0197-0",
+    "bytes": 3038
+  },
+  {
+    "url": "https://doi.org/10.14778/2536258.2536262",
+    "status": 403,
+    "final_url": "https://dl.acm.org/doi/10.14778/2536258.2536262",
+    "bytes": 5129
+  },
+  {
+    "url": "https://doi.org/10.14778/3137628.3137631",
+    "status": 403,
+    "final_url": "https://dl.acm.org/doi/10.14778/3137628.3137631",
+    "bytes": 5131
+  },
+  {
+    "url": "https://doi.org/10.2139/ssrn.3333296",
+    "status": 403,
+    "final_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3333296",
+    "bytes": 896438
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%201526-1989",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%201526-1989 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2035273-2020",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2035273-2020 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036073-2018",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036073-2018 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036073-2025",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036073-2025 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036344-2018",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036344-2018 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036344-2026",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2036344-2026 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2037988-2019",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2037988-2019 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2039786-2021",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2039786-2021 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2043697-2024",
+    "status": null,
+    "error": "SSLError: HTTPSConnectionPool(host='openstd.samr.gov.cn', port=443): Max retries exceeded with url: /bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2043697-2024 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+  },
+  {
+    "url": "https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html",
+    "status": 200,
+    "final_url": "https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html",
+    "bytes": 9930
+  },
+  {
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137",
+    "status": 403,
+    "final_url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137",
+    "bytes": 5107
+  },
+  {
+    "url": "https://www.gov.cn/zhengce/2022-12/19/content_5732695.htm",
+    "status": 200,
+    "final_url": "https://www.gov.cn/zhengce/2022-12/19/content_5732695.htm",
+    "bytes": 48564
+  },
+  {
+    "url": "https://www.gov.cn/zhengce/content/2019-04/15/content_5382991.htm",
+    "status": 200,
+    "final_url": "https://www.gov.cn/zhengce/content/2019-04/15/content_5382991.htm",
+    "bytes": 67395
+  },
+  {
+    "url": "https://www.iso.org/standard/27001.html",
+    "status": 403,
+    "final_url": "https://www.iso.org/standard/27001.html",
+    "bytes": 5074
+  },
+  {
+    "url": "https://www.iso.org/standard/35736.html",
+    "status": 403,
+    "final_url": "https://www.iso.org/standard/35736.html",
+    "bytes": 5074
+  },
+  {
+    "url": "https://www.iso.org/standard/50798.html",
+    "status": 403,
+    "final_url": "https://www.iso.org/standard/50798.html",
+    "bytes": 5080
+  },
+  {
+    "url": "https://www.iso.org/standard/56639.html",
+    "status": 403,
+    "final_url": "https://www.iso.org/standard/56639.html",
+    "bytes": 5082
+  },
+  {
+    "url": "https://www.iso.org/standard/62289.html",
+    "status": 403,
+    "final_url": "https://www.iso.org/standard/62289.html",
+    "bytes": 5080
+  },
+  {
+    "url": "https://www.iso.org/standard/81230.html",
+    "status": 403,
+    "final_url": "https://www.iso.org/standard/81230.html",
+    "bytes": 5074
+  },
+  {
+    "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0407/20260407213420895658136_pc.html",
+    "status": 200,
+    "final_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/0407/20260407213420895658136_pc.html",
+    "bytes": 22209
+  },
+  {
+    "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0120/20250120171724221513877_pc.html",
+    "status": 200,
+    "final_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0120/20250120171724221513877_pc.html",
+    "bytes": 6579
+  },
+  {
+    "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0120/20250120171914419632974_pc.html",
+    "status": 200,
+    "final_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0120/20250120171914419632974_pc.html",
+    "bytes": 6738
+  },
+  {
+    "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0830/20240830175752608663956_pc.html",
+    "status": 200,
+    "final_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0830/20240830175752608663956_pc.html",
+    "bytes": 20277
+  },
+  {
+    "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1122/20241122164142182915964_pc.html",
+    "status": 200,
+    "final_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1122/20241122164142182915964_pc.html",
+    "bytes": 6206
+  },
+  {
+    "url": "https://www.w3.org/TR/rdf11-concepts/",
+    "status": 200,
+    "final_url": "https://www.w3.org/TR/rdf11-concepts/",
+    "bytes": 120924
+  },
+  {
+    "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+    "status": 200,
+    "final_url": "https://www.w3.org/TR/vc-data-model-2.0/",
+    "bytes": 1023165
+  },
+  {
+    "url": "https://www.hep.com.cn/book/show/eacba84a-e829-4072-b9bb-c7785aaec0f1",
+    "status": 200,
+    "final_url": "https://www.hep.com.cn/book/show/eacba84a-e829-4072-b9bb-c7785aaec0f1",
+    "bytes": 8951,
+    "term_id": 1325,
+    "term": "量质融合管理",
+    "verification": "高等教育出版社官方图书页。官网 API 返回书名“大数据质量”、主编“王宏志 丁小欧”、ISBN 978-7-04-065197-3 和出版日期 2026-04-20。"
+  }
+]

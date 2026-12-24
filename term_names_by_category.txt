@@ -1,0 +1,1696 @@
+## 07.01.01 数据库通论 (235)
+1	数据库	database, DB
+2	数据库模型	database model
+3	层次数据模型	hierarchical data model
+4	网状数据模型	network data model
+5	关系数据模型	relational data model
+6	约束关系模型	constraint relational model
+7	空值关系模型	null value relational model
+8	偏序关系模型	partial order relational model
+9	概率关系模型	probabilistic relational model
+10	粗糙关系模型	rough relational model
+11	组件对象模型	component object model, COM
+12	实体-属性-值模型	entity-attribute-value model, EAV model
+13	文档对象模型	document object model, DOM
+14	实体-联系图	entity-relationship diagram
+15	实体-联系模型	entity-relationship model
+16	扩充实体-联系模型	extended entity-relationship model
+17	语义数据模型	semantic data model
+18	双时态数据模型	bi-temporal data model
+19	函数数据模型	functional data model
+20	图像数据模型	image data model
+21	嵌套集模型	nested set model
+22	NF2模型	NF2 model
+23	非SQL数据模型	No-SQL data modeling
+24	面向对象数据模型	object-oriented data model
+25	对象关系数据模型	object relational data model
+26	代理对象	deputy object
+27	对象代理数据模型	object deputy data model
+28	谓词数据模型	predicate data model
+29	半结构模型	semi-structured model
+30	场模型	field model
+31	空间数据模型	spatial data model
+32	时空数据模型	spatiotemporal data model
+33	时态数据模型	temporal data model
+34	星型模式	star schema
+35	层次数据库	hierarchical database
+36	网状数据库	network database
+37	关系型数据库	relational database
+38	面向对象数据库	object-oriented database
+39	对象代理数据库	object deputy database
+40	数据库模式	database schema
+41	内模式	internal schema
+42	外模式	external schema
+43	雪花模式	snowflake schema
+44	关系模式	relational schema
+45	语义集成	semantic integration
+46	中介件	mediator
+47	规范化	normalization
+48	XML模式定义	XML schema definition, XSD
+49	模式演化	schema evolution
+50	模式集成	schema integration
+51	完整性	integrity
+52	完整性控制	integrity control
+53	实体完整性	entity integrity
+54	参照完整性	referential integrity
+55	完整性验证	integrity validate
+56	完整性约束	integrity constraint
+57	表约束	table constraint
+58	定时约束	timing constraint
+59	统计约束	statistical constraint
+60	集合约束	set constraint
+61	状态约束	state constraint
+62	变迁约束	transition constraint
+63	立即约束	immediate constraint
+64	延期约束	deferred constraint
+65	存在约束	existing constraint
+66	匹配约束	matching constraint
+67	涵盖约束	containment constraint
+68	实时约束	real-time constraint
+69	约束分析	constraint analysis
+70	实体	entity
+71	联系	relationship
+72	键	key
+73	空值	null value
+74	主键	primary key
+75	外键	foreign key
+76	关系	relation
+77	元组	tuple
+78	属性	attribute
+79	基表	base table
+80	维表	dimension table
+81	事实表	fact table
+82	关系代数	relational algebra
+83	关系演算	relational calculus
+84	域关系演算	domain calculus
+85	元组关系演算	tuple calculus
+86	系	set
+87	数据依赖	data dependence
+88	函数依赖	functional dependence, FD
+89	多值依赖	multivalue dependency, MVD
+90	连接依赖	join dependency
+91	广义依赖	generalized dependency
+92	模糊函数依赖	fuzzy functional dependency
+93	序函数依赖	ordinal functional dependency
+94	第一范式	first normal form, 1NF
+95	主属性	prime attribute
+96	第二范式	second normal form, 2NF
+97	非平凡的函数依赖	non-trivial functional dependency
+98	部分函数依赖	partial functional dependency
+99	传递函数依赖	transitive functional dependency
+100	多值函数依赖	multi-valued functional dependency
+101	第三范式	third normal form, 3NF
+102	BC范式	BC normal form, BCNF
+103	第四范式	fourth normal form, 4NF
+104	阿姆斯特朗公理	Armstrong axioms
+105	泛关系	universal relation
+106	超图	hyper graph
+107	无环数据库	acyclic database
+108	数据库超图	database hyper graph
+109	α无环结构	α acyclic structure
+110	β无环结构	β acyclic structure
+111	γ无环结构	γ acyclic structure
+112	空间数据	spatial data
+113	移动对象	moving object
+114	空间元数据	spatial metadata
+115	接近度	proximity
+116	天际线	skyline
+117	路径表达式	path expression
+118	正规路径表达式	regular path expression
+119	不确定数据	uncertain data
+120	半结构化数据	semi-structured data
+121	序列数据	sequence data
+122	时变数据	time variant data
+123	时间序列数据	time-series data
+124	操作型数据	operational data
+125	万维网图	Web graph
+126	轨迹	trajectory
+127	词袋语义	bag semantic
+128	方体	cube
+129	分类表	taxonomy
+130	数据语义	data semantics
+131	数据流	data stream
+132	文档类型定义	document type definition, DTD
+133	数据描述语言	data description language, DDL
+134	数据操纵语言	data manipulation language, DML
+135	查询语言	query language, QL
+136	宿主语言	host language
+137	结构查询语言	structure query language, SQL
+138	SQL调用级接口	structured query language call level interface, SQL / CLI
+139	嵌入式结构查询语言	embedded structure query language, embedded SQL
+140	动态结构查询语言	dynamic structure query language, dynamic SQL
+141	可视化查询语言	visual query language, VQL
+142	类结构查询语言	SQL-like language
+143	地理标记语言	geographic markup language, GML
+144	可扩展样式表语言	extensible style sheet language, XSL
+145	数据抽取描述语言	extract description language
+146	RDF查询语言	RDF query language
+147	小枝模式查询	twig pattern query, TPQ
+148	XML关键字查询	XML keyword search
+149	XML查询语言	XML query language
+150	XML路径查询语言	X Path
+151	XML查询代数	XML query algebra
+152	属性图数据模型	property graph model
+153	管道关系查询语言	pipeline relational query language, PRQL
+154	图查询语言	graph query language
+155	多模型查询语言	Multi-Model Query Language
+156	多模态查询语言	Multi-Modal Query Language
+157	多模态数据库	Multi-Modal Database
+158	智能数据库	Intelligent Database
+159	过滤型向量搜索	Filtered Vector Search
+160	混合事务与分析处理	Hybrid Transactional and Analytical Processing
+161	数据新鲜度	Data Freshness
+162	性能隔离	Performance Isolation
+163	学习型查询优化器	Learned Query Optimizer
+164	学习型基数估计	Learned Cardinality Estimation
+165	学习型索引	Learned Index
+166	云托管数据库	Cloud-Hosted Database
+167	组合式数据库	Composable Database
+168	数据库管理系统	database management system
+169	数据库实例	database instance
+170	关系实例	relational instance；也称为relation
+171	关系原子	relation atom
+172	谓词	predicate
+173	常量谓词	constant predicate
+174	变量谓词	variable predicate；也称为non-constant predicate
+175	ML谓词	ML predicate
+176	规则	rule
+177	规则的条件	precondition of a rule
+178	规则的结果	consequence of a rule
+179	条件函数依赖	conditional functional dependency
+180	否定依赖	denial constraint
+181	匹配依赖	matching dependency
+182	实体增强规则	entity enhancing rule
+183	相关性	relevance
+184	多样性	diversity
+185	主观的评估	subjective measure/measurement/metric
+186	客观的评估	objective measure/measurement/metric
+187	支持度	support
+188	置信度	confidence
+189	简洁度	succinctness
+190	有效性	valid
+191	无效性	invalid
+192	平凡的函数依赖/规则	trivial dependency/rule
+193	左约简性	left-reduced
+194	非左约简性	non left-reduced
+195	最小性	minimal
+196	非最小性	non-minimal
+197	域	domain
+198	强一致性	strong consistency
+199	弱一致性	weak consistency
+200	可用性	Availability
+201	分区容错性	Partition Tolerance
+202	数据本地性	Data Locality
+203	扩展性	Scalability
+204	水平扩展	Scale Out
+205	垂直扩展	Scale Up
+206	异构性	Heterogeneity
+207	多活性	Multi-Active
+208	数据复制	Data Replication
+209	同态压缩	Homomorphic Compression
+210	批量载入	Bulk Load
+211	范围分片	Range Sharding
+212	哈希分片	Hash Sharding
+213	主从复制	Master-Slave Replication
+214	多主复制	Multi-Master Replication
+215	查询路由	Query Routing
+216	两阶段提交协议	Two-Phase Commit Protocol (2PC)
+217	三阶段提交协议	Three-Phase Commit Protocol (3PC)
+218	分布式一致性算法	Distributed Consensus Algorithm
+219	Paxos算法	Paxos Algorithm
+220	Raft算法	Raft Algorithm
+221	负载均衡	Load Balancing
+222	数据同步	Data Synchronization
+223	Shared-Nothing 架构	Shared-Nothing Architecture
+224	Shared-Disk 架构	Shared-Disk Architecture
+225	Shared-Everything 架构	Shared-Everything Architecture
+226	Multi-Tenant 架构	Multi-Tenant Architecture
+227	混合事务和分析处理	Hybrid Transactional/Analytical Processing (HTAP)
+228	数据偏斜	Data Skew
+229	轮转分片	Round-Robin Sharding
+230	分布式并发控制	Distributed Concurrency Control
+231	时态图数据模型	Temporal Graph Data Model
+232	历史图查询	Historical Graph Query
+1580	词元	token
+1651	第三方专业服务机构	third-party professional service organization
+1655	交易笔数	transaction count
+## 07.01.02 数据库设计 (130)
+233	数据库设计	database design
+234	数据库设计方法	database design method
+235	数据库设计文档规范	database design documentation normalization
+236	数据库设计工具	database design tools
+237	数据库概念结构设计	database conceptual structure design
+238	数据库逻辑结构设计	database logical structure design
+239	数据库规范化设计	database normalization designing
+240	数据库物理结构设计	database physical structure design
+241	数据库安保设计	database security design
+242	数据库评价	database evaluation
+243	数据建模	data modeling
+244	视频数据建模	video data modeling
+245	数据驱动式开发	data-driven development
+246	数据库重构	database restructuring
+247	数据库重组	database reorganization
+248	数据库调优	database tuning
+249	模式调优	schema tuning
+250	应用层调优	application-level tuning
+251	物理层调优	physical layer tuning
+252	面向行的数据库	Row-Oriented Database
+253	面向列的数据库	column-oriented database
+254	列存储数据库	column store database
+255	主动数据库	active database
+256	自治系统	self-managing systems
+257	空值数据库	null value database
+258	多模型数据库	multi-model database
+259	时序数据库	time-series database
+260	向量数据库	vector database
+261	区块链数据库	blockchain database
+262	图数据库	graph database
+263	图像数据库	image database
+264	原生图数据库	native graph database
+265	量子数据库	quantum database
+266	视频数据库	video database
+267	AI原生数据库	AI-native database
+268	概率数据库	probabilistic database
+269	内存数据库	main memory database
+270	持久内存数据库	persistent memory database
+271	闪存数据库	flash memory database
+272	基于闪存的数据库管理系统	flash-based DBMS
+273	嵌入式数据库	embedded database
+274	集中式体系结构	centralized architecture
+275	集群数据库	cluster databases
+276	分布式体系结构	distributed architecture
+277	分布式数据库	distributed database
+278	复制型数据库	replicated database
+279	分片数据库	sharded database
+280	并行数据库	parallel database
+281	对等计算数据库	peet-to-peer data-base
+282	云原生数据库	cloud-native database
+283	存算分离架构	disaggregated storage/compute
+284	无服务器数据库	serverless database
+285	无状态数据库	stateless database
+286	存算一体数据库	in-memory computing database
+287	GPU加速数据库	GPU-accelerated database
+288	微服务数据库	Microservices Database
+289	边缘数据库	edge database
+290	多维数据库	multidimensional data- base
+291	实时分析数据库	real-time analytics database
+292	分布式数据仓库	distributed data warehouse
+293	数据仓储	data store
+294	数据仓库	data warehouse, DW
+295	数据湖引擎	data lake engine
+296	BASE模型	BASE model
+297	CAP理论	CAP theory
+298	基本可用性	basically available
+299	软状态	soft state
+300	具有体系结构意识的数据库系统	architecture-conscious database system
+301	共享存储型体系结构	shared-memory architecture
+302	通用对等计算数据库框架	unified peer-to-peer database framework, UPDF
+303	半封闭数据库	semi-closed database
+304	数据编织	Data Fabric
+305	多层结构	multilayered architecture
+306	数据独立性	data independence
+307	数据编排	data orchestration
+308	数据网格	data mesh
+309	数据可用性层	data accessibility layer
+310	数据可移植性	data portability
+311	数据虚拟化	data virtualization
+312	数据字典	data dictionary
+313	数据合约	data contract
+314	数据民主化	data democratization
+315	数据血缘分析	data lineage analysis
+316	数据共享协议	data sharing protocol
+317	数据重力	data gravity
+318	近数据处理	near-data processing
+319	RDMA优化网络	RDMA-optimized network
+320	FPGA索引加速	FPGA-accelerated indexing
+321	事件-条件-动作规则	event-condition-action rule
+322	事件驱动数据库	event-driven database
+323	对象链接与嵌入	object link and embedding, OLE
+324	数据适配器	adaptor
+325	跨介质存储管理程序	cross-media storage manager
+326	数据库测试	database testing
+327	实体集	entity set
+328	简单属性	simple attribute
+329	复合属性	composite attribute
+330	单值属性	single-valued attribute
+331	多值属性	multi-valued attribute
+332	派生属性	derived attribute
+333	联系集	relationship set
+334	二元联系集	binary relationship set
+335	联系集的度	degree
+336	映射基数	mapping cardinality
+337	弱实体集	weak entity set
+338	强实体集	strong entity set
+339	标识性实体集	identifying entity set
+340	标识性联系	identifying relationship
+341	角色	role
+342	统一建模语言	unified modeling language
+343	特化	specialization
+344	概化	generalization
+345	聚集	aggregation
+346	分解	decomposition
+347	有损分解	lossy decomposition
+348	无损分解	lossless decomposition
+349	合法实例
+350	闭包	closure
+351	逻辑蕴含	logically imply
+352	Boyce-Codd范式	Boyce-Codd normal form
+353	BCNF分解	BCNF decompoistion
+354	原子域	atomic domain
+355	去规范化	denormalization
+356	唯一角色假设	unique-role assumption
+357	超码	superkey
+358	主码	primary Key
+359	候选码	candidate Key
+360	实体联系（关系）图	entity-relationship diagram
+361	属性继承	attribute inheritance
+362	数据约束	data constraint
+## 07.01.03 数据库存储管理 (90)
+363	稀疏数据	sparse data
+364	数据扭曲	data skew
+365	数据压缩	data compression
+366	透明数据压缩	transparent data compression
+367	冷数据存储	cold data storage
+368	嵌入存储引擎	embedding storage engine
+369	倒排索引	inverted index
+370	后缀树	suffix tree
+371	智能存储系统	intelligent storage system
+372	数据库索引	database index
+373	函数索引	Function-Based Index
+374	音频索引	audio indexing
+375	位图索引	bitmap index
+376	格文件	grid file
+377	高维索引	high-dimensional indexing
+378	内存索引	main-memory index
+379	空间索引	spatial index
+380	时态索引	temporal index
+381	事务时间索引	transaction-time indexing
+382	潜在语义索引	latent semantic indexing
+383	署名文件	signature file
+384	动态数据复制	dynamic replication
+385	适配数据复制算法	adaptive data replication algorithm
+386	版本管理	version management
+387	数据复制优化	optimistic replication
+388	内容管理	content management
+389	移动对象数据管理	moving object management
+390	普适数据管理	pervasive data management
+391	日志结构合并树	log-structured merge-tree, LSM-Tree
+392	文档存储	document store
+393	段	segment
+394	堆表	heap table
+395	分区	partitioning
+396	分片	sharding
+397	缓存	cache
+398	聚簇表	clustered table
+399	非聚簇表	non-clustered table
+400	段页式存储	segment-page storage
+401	列式存储	columnar storage
+402	内存映射文件	memory-mapped file
+403	邻接表	adjacency list
+404	页压缩	page compression
+405	布隆过滤器	bloom filter
+406	索引顺序存取方法	ISAM
+407	联合索引	composite index
+408	稀疏索引	sparse index
+409	跳表	skip list
+410	全文索引	full-text index
+411	数据冗余	data redundancy
+412	数据归档	data archiving
+413	表空间	Tablespace
+414	堆文件	Heap File
+415	连续归档	Continuous Archiving
+416	差分编码	Delta Encoding
+417	异或压缩	XOR Compression
+418	参考系编码	Frame of Reference
+419	行程编码	Run-Length Encoding，RLE
+420	二阶差分	Delta-of-Delta
+421	自适应压缩	Adaptive Compression
+422	前缀压缩	Prefix Compression
+423	浮点数尾数	Mantissa
+424	单时序数据	Univariate Time Series
+425	多时序数据	Multivariate Time Series
+426	多级索引	Multilevel Index
+427	垂直分区	Vertical Partitioning
+428	顺序扫描	Sequential Scan
+429	索引扫描	Index Scan
+430	位图扫描	Bitmap Scan
+431	数据块 / 页面	Data Block / Page
+432	定长记录	Fixed-Length Record
+433	变长记录	Variable-Length Record
+434	顺序文件	Sequential File
+435	聚簇文件	Clustered File
+436	散列文件	Hashed File
+437	查询代价	Query Cost
+438	I/O 代价	I/O Cost
+439	缓冲区替换策略	Buffer Replacement Policy
+440	崩溃恢复	Crash Recovery
+441	介质恢复	Media Recovery
+442	恢复管理器	Recovery Manager
+1582	数据中心	data center
+1583	数据存储	data storage
+1584	云存储	cloud storage
+1596	区块链	blockchain
+1604	原始数据	raw data
+1605	动态数据	data in motion
+1606	静态数据	data at rest
+1607	热数据	hot data
+1608	温数据	warm data
+1609	冷数据	cold data
+## 07.01.04 数据库查询处理 (92)
+443	选取	select
+444	游标	cursor
+445	缓存游标	cursor caching
+446	滑动窗口	sliding window
+447	更新	update
+448	删除	delete
+449	追加	append
+450	撤销	drop
+451	并运算	union
+452	投影	project
+453	连接	join
+454	半连接	semijoin
+455	自然连接	natural join
+456	等值连接	equijoin
+457	外连接	outer join
+458	自连接	self-join
+459	关系除法	division
+460	过滤	filtering
+461	转置	transposition
+462	排序合并连接	sort-merge join
+463	近似连接	approximate join
+464	相似性连接	similarity join
+465	基于位置的连接	location-based join
+466	近似字符串匹配	approximate string matching
+467	结构连接	structural join
+468	主动查询	active query
+469	被动查询	passive query
+470	内容和结构查询	content-and-structure query
+471	连续查询	continuous query
+472	紧密对偶查询	closest-pair query
+473	长期运行的查询	long running queries
+474	k近邻查询	k-nearest neighbor query
+475	Top-K查询	Top-K query
+476	近似查询	approximate querying
+477	视频查询	video querying
+478	哼音查询	query by humming
+479	包含查询	query containment
+480	偏好查询	preference query
+481	内容查询	content-only query
+482	按例查询	query by example
+483	范围查询	range query
+484	全局查询	global query
+485	图例查询	query by pictorial example, QPE
+486	合取查询	conjunctive query
+487	递归查询	recursive query
+488	冰山查询	iceberg query
+489	近邻查询	nearest neighbor query
+490	接近度查询	proximity query
+491	相似度查询	similarity query
+492	天际线查询	skyline query
+493	小枝查询	twig query
+494	嵌套循环法	nested loop method
+495	联机分析处理	online analytical processing, OLAP
+496	成组数据处理	set-at-a-time processing
+497	适配查询处理	adaptive query processing
+498	图联机分析处理	graph OLAP
+499	具有缓存意识的查询处理	cache-conscious query processing
+500	缓存器投资	cache investment
+501	物化查询表	materialized query table
+502	查询转换	query translation
+503	查询扩展	query expansion, QE
+504	查询重写	query rewriting
+505	查询调优	query tuning
+506	查询松弛	query relaxation
+507	查询运送	query shipping
+508	数据访问路径	data access path
+509	邻近搜索	nearest neighbor search
+510	布尔搜索	Boolean search
+511	向量搜索	vector search
+512	数据库性能优化	database performance tuning
+513	查询优化	query optimization
+514	统计直方图	histogram
+515	魔集	magic set
+516	查询内并行机制	intra-query parallelism
+517	查询间并行机制	inter-query parallelism
+518	物理优化	physical optimization
+519	连接操作优化	join optimization
+520	嵌套查询优化	nested query optimization
+521	启发式优化	heuristic optimization
+522	基于代价的查询优化	cost-based query optimization
+523	语义查询优化	semantic query optimization
+524	多查询优化	multi-query optimization
+525	下钻分析	drill-down analysis
+526	复合事件处理	complex event processing
+527	数据运送	data shipping
+528	混合运送	hybrid shipping
+529	数据流管理系统	data stream management system
+530	空间建模	spatial modeling
+531	视图物化	view materialization
+532	存储过程	stored procedure, SP
+533	数据库查询监视器	database query monitor
+534	GPU加速查询	GPU-accelerated query
+## 07.01.05 数据库事务管理 (151)
+535	事务	transaction
+536	ACID性质	ACID property
+537	原子性	atomicity
+538	一致性	consistency
+539	隔离性	isolation
+540	持久性	durability
+541	语义原子性	semantic atomicity
+542	数据一致性	data consistency
+543	应用一致性	application consistency
+544	事务一致性	transaction consistency
+545	特定时刻一致性	point-in-time consistency
+546	一致性检验	consistency check
+547	最终一致性	eventual consistency
+548	隔离级别	isolation level
+549	脏读	dirty read
+550	读已提交	read committed
+551	可重复读	repeatable read
+552	可串行性	serializability
+553	幻影	phantom
+554	镜像	mirror
+555	事务调度	transaction scheduling
+556	封锁	locking
+557	封锁方法	locking scheduler
+558	两阶段锁	two-phase lock, 2PL
+559	锁粒度	lock granularity
+560	意向锁	intention lock
+561	共享型锁	shared lock
+562	排他型锁	exclusive lock
+563	死锁	deadlock
+564	等待图	wait-for graph, WFG
+565	乐观方法	optimistic scheduler
+566	时间戳方法	timestamp ordering
+567	多版本并发控制	multi-version concurrency control
+568	软件事务存储技术	software transactional memory
+569	提交	commit
+570	异常中止	abort
+571	并发控制调优	tuning concurrency control
+572	高级事务模型	advanced transaction mode
+573	链式事务	chained transaction
+574	补偿事务	compensating transaction
+575	契约事务	escrow transaction
+576	长事务	long transaction
+577	嵌套事务	nested transaction
+578	单层事务	flat transaction
+579	万维网事务	Web transaction
+580	多层事务	multilevel transaction
+581	分布式事务	distributed transaction
+582	全局事务	global transaction
+583	开嵌套事务	open nested transaction
+584	推送事务	push transaction
+585	长篇事务	saga transaction, sagas
+586	工作流事务	workflow transaction
+587	大容量事务	high volume transaction
+588	分拆事务	split transaction
+589	事务时间	transaction time
+590	有效时间	valid time
+591	事务分片	transaction chopping
+592	两段提交协议	two-phase commitment protocol
+593	三段提交协议	three-phase commitment protocol
+594	协调者	coordinator
+595	参与者	participant
+596	安保事务处理	secure transaction processing
+597	可恢复性	Recoverability
+598	已提交	Committed
+599	已中止	Aborted
+600	执行失败	Failed
+601	执行中	active
+602	部分提交	Partially Committed
+603	调度	schedule
+604	冲突可串行性	conflict serializable
+605	冲突等价	conflict equivalent
+606	优先图	Precedence graph
+607	可恢复调度	Recoverable schedule
+608	级联回滚	Cascading rollback
+609	无级联调度	Cascadeless schedules
+610	视图可串行化	view serializable
+611	视图等价	view equivalent
+612	读取未提交	Read uncommitted
+613	读取	read
+614	写入	write
+615	多版本时间戳顺序	Multiversion Timestamp Ordering
+616	多版本两阶段锁	Multiversion Two-Phase Locking
+617	多版本模式	Multiversion Schemes
+618	一系列版本	a sequence of versions
+619	只读事务	read-only transaction
+620	更新事务	update transactions
+621	严格两阶段锁	rigorous two-phase locking
+622	序列化调度	serializable schedules
+623	存储代价	storage overhead
+624	外键约束检查	foreign key constraint checking
+625	快照隔离	Snapshot Isolation
+626	并发控制冲突	concurrency conflicts
+627	OLTP 事务	OLTP transactions
+628	逻辑快照	logical  snapshot
+629	普通锁	normal locking
+630	数据库状态	database state
+631	异常的多样性	variety of anomalies
+632	快照隔离程度	snapshot isolation level
+633	先提交者胜出规则‌	First-committer-wins rule
+634	并发更新	Concurrent updates
+635	序列化错误	Serialization error
+636	快照读取	Snapshot Read
+637	快照写入	Snapshot Write
+638	先更新者胜	First-updater-wins
+639	斜写	skew write
+640	幻影现象	phantom phenomenon
+641	快照隔离异常	Snapshot Isolation Anomalies
+642	只读事务异常	read-only transaction anomaly
+643	快照之外	outside of snapshot
+644	序列化快照隔离	Serializable Snapshot Isolation
+645	幻影谓词	phantom predicate
+646	并发的弱程度	WEAK LEVELS OF CONCURRENCY
+647	二级一致性	Degree-two consistency
+648	错误的数据库状态	erroneous database state
+649	游标稳定性	Cursor stability
+650	乐观并发控制	optimistic concurrency control
+651	在线索引构建	Online Index Creation
+652	螃蟹协议	Crabbing protocol
+653	B-链接树锁定协议	B-link tree locking protocol
+654	无锁技术	Latch-free techniques
+655	短期锁定	Short term lock
+656	非两阶段调度	non-two phase schedule,
+657	实时事务系统	Real-Time Transaction Systems
+658	提交依赖	commit dependency
+659	兼容性函数	compatibility function
+660	锁兼容性矩阵	lock-compatibility matrix
+661	锁点	lock point
+662	严格两段锁协议	strict two-phase locking protocol
+663	严格化两段锁协议	rigorous two-phase locking protocol
+664	锁转换	lock conversion
+665	升级	upgrade
+666	降级	downgrade
+667	锁表	lock table
+668	死锁处理	deadlock handling
+669	死锁预防	deadlock prevention
+670	死锁检测	deadlock detection
+671	死锁恢复	deadlock recovery
+672	抢占式	preemptive
+673	非抢占式	nonpreemptive
+674	等待-死亡策略	wait-die scheme
+675	抢占-等待策略	wound-wait scheme
+676	锁超时	lock timeout
+677	饥饿	starvation
+678	意向共享锁	intention-shared lock
+679	意向排他锁	intention-exclusive lock
+680	共享并意向排他锁	shared and intention-exclusive lock
+681	锁定升级	lock escalation
+682	索引加锁	index-locking
+683	谓词锁	predicate locking
+684	托马斯写规则	Thomas’ write rule
+685	验证协议	validation protocol
+## 07.01.06 数据库备份恢复 (81)
+686	数据备份恢复设计	data backup recovery design
+687	数据库调试与维护	database debugging and maintenance
+688	数据连续性	data continuity
+689	数据库混沌工程	database chaos engineering
+690	数据韧性	data resilience
+691	日志	log
+692	归档日志	archive log
+693	事务日志	transaction log
+694	日志回放	log replay
+695	回滚	rollback
+696	回滚段	rollback segment
+697	备份	backup
+698	逻辑备份	logical backup
+699	物理备份	physical backup
+700	快照备份	snapshot backup
+701	全量备份	full backup
+702	增量备份	incremental backup
+703	差异备份	differential backup
+704	日志备份	log backup
+705	块级备份	block-level backup
+706	合成备份	synthetic backup
+707	并行备份	parallel backup
+708	流式备份	streaming backup
+709	备份链	backup chain
+710	冷备份	cold backup
+711	热备份	hot backup
+712	网络附加存储	network-attached storage, NAS
+713	云原生备份	cloud-native backup
+714	备份保留策略	retention policy
+715	增量传输	incremental transfer
+716	增量合并	incremental merge
+717	一致性组	consistency group
+718	校验和	checksum
+719	复制	replication
+720	跨区域复制	cross-region replication
+721	分布式数据同步协议	distributed synchronization protocol
+722	故障	fault
+723	故障转移	failover
+724	恢复	recovery
+725	恢复时间目标	recovery time objective, RTO
+726	恢复点目标	recovery point objective, RPO
+727	裸机恢复	bare-metal recovery
+728	部分恢复	partial recovery
+729	前滚恢复	roll-forward recovery
+730	逻辑恢复	logical restore
+731	物理恢复	physical restore
+732	时间点恢复	point-in-time recovery, PITR
+733	时间线恢复	timeline recovery
+734	并行恢复	parallel recovery
+735	存储介质	storage media
+736	备份压缩	backup compression
+737	连续数据保护	continuous data protection, CDP
+738	灾难恢复演练	disaster recovery drill
+739	自愈数据库	self-healing database
+740	事务故障	transaction failure
+741	软故障	soft fault
+742	硬故障	hard fault
+743	数据转储	data dump
+744	静态转储	static dump
+745	动态转储	dynamic dump
+746	检查点	checkpoint
+747	数据库镜像	database mirror
+748	重做队列	redo list
+749	撤销队列	undo list
+750	数据库容灾	database diaster recovery
+751	预写日志	write ahead log
+752	回滚日志	rollback log
+753	重做日志	redo log
+754	备份窗口	backup window
+755	闪回	flashback
+756	数据完整性验证	backup checksum
+757	备份加密	backup encryption
+758	按备份集恢复	recovery by backup set
+759	备份集	backup set
+760	恢复模式	recovery mode
+761	部分备份	partial backup
+762	灾难恢复	disaster recovery
+763	单点故障	single point of failure
+764	本地备份	local backup
+765	远程备份	remote backup
+766	混合备份	hybrid backup
+## 07.01.07 数据库安全 (90)
+767	权限	authority
+768	访问特权	access privilege
+769	视图	view
+770	授权	grant
+771	收回授权	revoke
+772	最小权限原则	principle of least privilege
+773	职责分离原则	seperation of privileges
+774	多级安全关系	multilevel security relation
+775	安全性公理	security axiom
+776	安全性模型	security model
+777	列级安全	column-level security
+778	行级安全	row-level security
+779	多租户安全	multi-tenancy security
+780	访问日志	access log
+781	个人信息管理	personal information management, PIM
+782	查询控制	query control
+783	推理控制	inference control
+784	推理通道	inference channel
+785	统计推理	statistical inference
+786	基于元数据的推理	inference based on metadata
+787	基于数据内容的推理	inference based on data content
+788	完整性约束推理	inference based on integrity constraint
+789	函数依赖推理	inference based on functional dependency
+790	自主存取控制	discretionary access control
+791	强制存取控制	mandatory access control
+792	数据移动控制	data mobile control
+793	基于角色的访问控制	role-based access control (RBAC)
+794	基于属性的访问控制	attribute-based access control (ABAC)
+795	访问控制列表	access control list (ACL)
+796	安全数据视图	SEA view
+797	数据库审计	database audit
+798	审计追踪	audit trail
+799	数据主权	data sovereignty
+800	数据主权云	data sovereignty cloud
+801	数据道德准则	Data Ethical Guidelines
+802	法律数据一致性	juridical data compliance
+803	高可用性	high availability (HA)
+804	数据完整性	data integrity
+805	事务完整性	transaction integrity
+806	数据篡改	data tampering
+807	数据毒性检测	data toxicity detection
+808	数据伦理审计	data ethics auditing
+809	数据流动性	data liquidity
+810	数据影子	data shadow
+811	数据库水印技术	database water-mark
+812	去中心化标识符	decentralized identifier, DID
+813	数据可逆性	data reversibility
+814	数据信任层	data trust layer
+815	数据隐私	data privacy
+816	数据泄露	data leakage
+817	数据脱敏	data masking
+818	数据脱敏即服务	data masking as a service
+819	k匿名	k-anonymity
+820	位置匿名	location anonymization
+821	位置隐私	location privacy
+822	查询隐私	query privacy
+823	差分隐私	differential privacy
+824	数据微扰	data perturbation
+825	对称加密	symmetric encryption
+826	非对称加密	asymmetric encryption
+827	密钥管理	key management
+828	同态加密	homomorphic encryption
+829	机密计算数据库	confidential computing database
+830	同态加密数据库	homomorphic encryption database
+831	蜜罐	honeypot
+832	SQL注入	SQL injection
+833	缓冲区溢出	buffer overflow
+834	跨站脚本	cross-site scripting (XSS)
+835	拒绝服务攻击	denial of service (DoS)
+836	分布式拒绝服务攻击	distributed denial of service (DDoS)
+837	侧信道攻击	side-channel attack
+838	中间人攻击	man-in-the-middle attack (MITM)
+839	重放攻击	replay attack
+1581	数据流通安全	data circulation security
+1602	个人信息	personal information
+1603	敏感个人信息	sensitive personal information
+1669	数据安全技术	data security technology
+1670	数据安全能力	data security capability
+1671	可信执行环境	trustworthy execution environment
+1672	可信身份凭证	trustworthy identity credential
+1673	失效身份凭证	invalid credential
+1674	去标识化	de-identification
+1675	匿名化	anonymization
+1676	重标识	reidentification
+1677	一致性验证	consistency verification
+1678	用户授权令牌	user authorization token
+1679	隐私计算	privacy computing
+1680	隐私保护计算	privacy-preserving computation
+1681	密态计算	cryptographical computation
+1682	数据沙箱	data sandbox
+## 07.01.08 新型数据库 (177)
+840	非结构化数据	unstructured data
+841	元数据库	meta database
+842	存档数据库	archival database
+843	生物数据库	biological database
+844	文档数据库	document databases
+845	传感器网络数据库	sensor network database
+846	空间数据库	spatial database
+847	时空数据库	spatial-temporal database
+848	时态数据库	temporal database
+849	文本数据库	text database
+850	不确定数据库	uncertain database
+851	非结构数据管理系统	unstructured data management system
+852	纯XML数据库系统	native XML database systems
+853	工作流管理	workflow management
+854	数据库内涵	database intension
+855	数据库外延	database extension
+856	演绎数据库	deductive database
+857	Prolog语言	Prolog language
+858	Datalog语言	Datalog language
+859	用户自定义时间	user-defined time
+860	快照数据库	snapshot database
+861	回滚数据库	rollback database
+862	历史数据库	historical database
+863	双时态数据库	bi-temporoal database
+864	多媒体数据库	multi-media database
+865	二进制大对象	binary large object, BLOB
+866	空间实体	spatial entity
+867	空间数据完整性约束	spatial data integrity constraint
+868	空间拓扑关系完整性约束	spatial topological relationship integrity constraint
+869	数字高程模型	Digital Elevation Model,DEM
+870	数字地形模型	Digital Terrain Model,DTM
+871	Spaghetti数据结构	Spaghetti data structure
+872	栅格数据结构	grid data structure
+873	局部操作	local operation
+874	聚焦操作	focal operation
+875	区域操作	zonal operation
+876	空间结构化查询语言	Spatial Structured Query Language，SSQL
+877	四叉树	quad-tree
+878	空间填充曲线	space-filling curve
+879	序列快照模型	Sequent Snapshots
+880	基态修正模型	Base State with Amendments
+881	时空立方体模型	Space-time Cube
+882	资源池化	resource pooling
+883	弹性调度	elastic scheduling
+884	垂直伸缩	vertical scaling
+885	水平伸缩	horizontal scaling
+886	基础设施即服务	infrastructure as a service
+887	向量嵌入	vector embedding
+888	嵌入向量	embedding vector
+889	向量相似性搜索	vector similarity search
+890	相似性度量	similarity metric
+891	最大内积搜索	maximum inner-product search
+892	近似最近邻搜索	approximate nearest neighbor search
+893	向量索引	vector index
+894	可导航小世界图	navigable small world graph
+895	分层的可导航小世界图	hierarchical navigable small world graph
+896	局部敏感哈希	locality sensitive hashing
+897	量化	quantization
+898	乘积量化	product quantization
+899	标量量化	scalar quantization
+900	过滤向量相似性搜索	filtered vector similarity search
+901	每秒查询次数	query per second, QPS
+902	专家数据库系统	expert database system, EDS
+903	嵌入模型	Embedding model
+904	向量空间	Vector space
+905	距离度量	Distance metric
+906	索引剪枝	Index pruning
+907	属性图	Property graph
+908	图遍历	Graph traversal
+909	模式匹配	Pattern matching
+910	张量存储	Tensor storage
+911	稀疏张量	Sparse tensor
+912	张量分解	Tensor decomposition
+913	张量代数	Tensor algebra
+914	并行张量计算	Parallel tensor computation
+915	轻量化存储	Lightweight storage
+916	零配置	Zero-configuration
+917	原生数据库	Native Database
+918	原生图存储	Native graph storage
+919	无模式设计	Schema-less design
+920	原生接口	Native API
+921	物化视图	Materialized view
+922	事务隔离级别	Transaction isolation level
+923	两阶段提交	Two-phase commit (2PC)
+924	三阶段提交	Three-phase commit (3PC)
+925	并发控制	Concurrency control
+926	移动对象数据库	Moving object database
+927	轨迹数据	Trajectory data
+928	时空连接查询	Spatio-temporal join
+929	栅格数据库	Raster database
+930	R树	R-tree
+931	KD树	KD-tree
+932	八叉树	Octree
+933	平台即服务	Platform as a Service (PaaS)
+934	软件即服务	Software as a Service (SaaS)
+935	函数即服务	Function as a Service (FaaS)
+936	自动扩缩容	Auto-scaling
+937	余弦相似度	Cosine similarity
+938	欧氏距离	Euclidean distance
+939	曼哈顿距离	Manhattan distance
+940	杰卡德相似度	Jaccard similarity
+941	最小哈希	MinHash
+942	基于图的索引	Graph-based index
+943	倒排文件索引	Inverted File Index
+944	召回率	Recall
+945	延迟	Latency
+946	吞吐量	Throughput
+947	知识库	Knowledge base
+948	推理引擎	Inference engine
+949	产生式规则系统	Production rule system
+950	本体论	Ontology
+951	语义网	Semantic web
+952	资源描述框架	Resource Description Framework
+953	Web本体语言	Web Ontology Language
+954	GPU加速的数据库管理系统	GPU-Accelerated DBMS
+955	学习型代价模型	Learned Cost Models
+956	向量数据库/向量搜索引擎	Vector Database / Vector Search Engine
+957	列式数据库	Columnar Database
+958	计算存储	Computational Storage
+959	FPGA加速	FPGA Acceleration
+960	自动调优	Auto-Tuning
+961	多语言持久性	Polyglot Persistence
+962	变更数据捕获	Change Data Capture
+963	自然语言转SQL	NL2SQL
+964	学习查询优化	Learned Query Optimization
+965	事务性流处理	Transactional Stream Processing
+966	低延迟消息传递	Low-Latency Messaging
+967	分布式共享内存（DSM）	Distributed Shared Memory (DSM)
+968	内存分离	Memory Disaggregation
+969	数据放置策略	Data Placement Strategies
+970	CXL 内存	CXL Memory
+971	缓存行粒度访问	Cache-Line-Grained Access
+972	计算快速链路	Compute Express Link
+973	内存池化	Memory Pooling
+974	内存扩展	Memory Expansion
+975	缓存一致性	Cache Coherence
+976	混合内存系统	Hybrid Memory Systems
+977	相似性搜索/语义搜索	Similarity Search/Semantic Search
+978	混合搜索	Hybrid Search
+979	元数据过滤	Metadata Filtering
+980	向量化	Vectorization
+981	多向量搜索	Multi-Vector Search
+982	上下文感知的检索	Context-Aware Retrieval
+983	高级检索增强生成	Advanced RAG
+984	计算下推	Computation Pushdown
+985	持久内存	Persistent Memory
+986	非易失性内存	Non-Volatile Memory
+987	字节可寻址	Byte-Addressable
+988	直接存取	Direct Access
+989	增强异步DRAM刷新	Enhanced Asynchronous DRAM Refresh
+990	非时序写入	Non-temporal Write
+991	读写放大	Read/Write Amplification
+992	GPU持久内存系统	GPU Persistent Memory System
+993	异构数据库系统	Heterogeneous Database System
+994	CPU-GPU混合数据库	CPU-GPU Hybrid Database
+995	GPU加速查询执行引擎	GPU-Accelerated Query Execution Engine
+996	缓存行对齐	Cache Line Alignment
+997	内存池	Memory Pool
+998	数据局部性	Data Locality
+999	管道执行	Pipeline Execution
+1000	向量化执行	Vectorized Execution
+1001	线程束	Warp
+1002	单指令多线程	Single Instruction, Multiple Threads, SIMT
+1003	GPU高带宽内存	GPU High-Bandwidth Memory, HBM
+1004	流多处理器	Streaming Multiprocessor, SM
+1005	全局内存	Global Memory
+1585	数据空间	data space
+1586	可信数据空间	trustworthy data space
+1587	数据计算	data computing
+1588	分布式计算	distributed computing
+1589	算力	compute capability
+1590	数联网	internet of data
+1591	高速数据网	high speed data network
+1592	物联感知数据	IoT sensing data
+1593	产业互联网	industry internet
+1594	数场	data field
+1595	数据元件	data component
+## 07.02.01 大数据通论 (81)
+1006	大数据	Big Data
+1007	大数据模型	Big Data Model
+1008	大数据平台	Big Data Platform
+1009	大数据特性	Big Data Characteristics (Volume, Velocity, Variety, Value)
+1010	大数据管理	Big Data Management
+1011	大数据分析	Big Data Analysis
+1012	大数据采集	Big Data Acquisition
+1013	大数据安全	Big Data Security
+1014	大数据可视化	Big Data Visualization
+1015	大数据治理	Big Data Governance
+1016	大数据存储	Big Data Storage
+1017	大数据集成	Big Data Integration
+1018	大数据隐私	Big Data Privacy
+1019	大数据质量	Big Data Quality
+1020	大数据生态系统	Big Data Ecosystem
+1021	结构化数据	Structured Data
+1022	数据集市	Data Mart
+1023	数据湖	Data Lake
+1024	大数据架构	Big Data Architecture
+1025	大数据批处理	Big Data Batch Processing
+1026	大数据生命周期	Big Data Lifecycle
+1027	大数据流处理	Big Data Stream Processing
+1028	大数据应用	Big Data Applications
+1029	大数据产业	Big Data Industry
+1030	弹性计算	Elastic Computing)
+1031	数据管道	Data Pipeline
+1032	智能数据云	Intelligent Data Cloud
+1033	元数据	Metadata
+1034	数据治理
+1035	数据质量
+1036	数据安全
+1037	分布式文件系统
+1038	大数据分布式计算模型	Big Data Distributed Computing Model
+1039	实时流计算框架	Real-Time Stream Processing Framework
+1040	流批一体处理引擎
+1041	并行编程模型	Parallel Programming Model
+1042	大数据资源管理	Big Data Resource Management
+1043	大数据任务调度	Big Data Task Scheduling
+1044	大数据挖掘	Big Data Mining
+1045	大数据建模	Big Data Modeling
+1046	大数据降维	Big Data Dimensionality Reduction
+1047	大数据审计	Big Data Auditing
+1048	大数据数据脱敏	Big Data Data Masking
+1049	数据并行	Data Parallelism
+1050	模型并行	Model Parallelism
+1051	数据中台	Data Middle Platform
+1052	边缘计算	Edge Computing
+1053	云计算	Cloud Computing
+1054	雾计算	Fog Computing
+1055	批处理计算	Batch Processing
+1056	流计算	Stream Computing / Stream Processing
+1057	图计算	Graph Computing
+1058	大数据处理	Big Data Processing
+1059	大数据处理架构	Big Data Processing Architectures
+1060	云数据库	Cloud Databases
+1061	数据预处理	Data Preprocessing
+1062	时空大数据	Spatio-Temporal Big Data
+1063	交通大数据	Transportation Big Data
+1064	能源大数据	Energy Big Data
+1065	工业大数据	Industrial Big Data
+1066	农业大数据	Agricultural Big Data
+1067	教育大数据	Educational Big Data
+1068	外贸大数据	Foreign Trade Big Data
+1069	医疗大数据	Healthcare Big Data
+1070	大数据侦查	Big Date Criminal Investigation
+1071	大数据风控	Big Data Risk Control
+1072	大数据金融	Big Data Finance
+1073	大数据营销	Big Data Marketing
+1563	数据	data
+1564	数据科学	data science
+1565	数据价值	data value
+1566	数据资源	data resources
+1567	数据管理	data management
+1569	数据利用	data utilization
+1570	数据产业	data industry
+1574	数字连续性	digital continuity
+1597	公共数据	public data
+1599	政务数据	government data
+1600	科学数据	scientific data
+1601	企业数据	enterprise data
+1619	数据标识	data identification
+## 07.02.02 大数据处理 (84)
+1074	流处理	Stream Processing
+1075	数据分片	Data Sharding
+1076	数据版本控制	Data Version Control
+1077	数据去重	Data Deduplication
+1078	数据过滤	Data Filtering
+1079	数据抽象	Data Abstraction
+1080	零拷贝技术	Zero-Copy
+1081	万维网爬虫	Web Scraping
+1082	数据汇聚	Data Aggregation
+1083	缺失值处理	Missing Value Imputation
+1084	异常值检测	Outlier Detection
+1085	数据规范化	Data Normalization
+1086	数据标准化	Data Standardization
+1087	特征工程	Feature Engineering
+1088	数据抽样	Data Sampling
+1089	数据转换	Data Transformation
+1090	数据分箱	Data Binning / Bucketing
+1091	特征缩放	Feature Scaling
+1092	类别不平衡处理	Handling Imbalanced Data
+1093	文本向量化	Text Vectorization
+1094	词频-逆文档频率	Term Frequency-Inverse Document Frequency (TF-IDF)
+1095	数据透视	Data Pivoting
+1096	数据验证	Data Validation
+1097	增量加载	Incremental Loading
+1098	数据目录	Data Catalog
+1099	分布式数据存储	distributed data storage
+1100	数据分布	data distribution
+1101	一致性哈希	consistent hashing
+1102	窄依赖	narrow dependency
+1103	混洗依赖	shuffle dependency
+1104	键值对	key-value pair
+1105	列族	column family
+1106	序列文件	sequence file
+1107	数据框	data frame
+1108	仓库规模计算机	warehouse-scale computer
+1109	微批	micro batch
+1110	主动备份	active replication
+1111	上游备份	upstream backup
+1112	离散流	discrete streaming (DStream)
+1113	混洗分组	shuffle grouping
+1114	按键分组	key grouping
+1115	至多一次处理语义	at most once semantics
+1116	至少一次处理语义	at least once semantics
+1117	恰好一次处理语义	exactly once semantics
+1118	MapReduce	MapReduce
+1119	混洗	shuffle
+1120	弹性分布式数据集	resilient distributed dataset (RDD)
+1121	世系	lineage
+1122	溢写	spill
+1123	核外计算	out-of-core computing
+1124	组合器	combiner
+1125	图处理	graph processing
+1126	时态图	temporal graph
+1127	以顶点为中心	vertex-centric
+1128	图划分	graph partitioning
+1129	以边为中心	edge-centric
+1130	压缩稀疏行	compressed sparse row
+1131	度分布	degree distribution
+1132	幂定律	power law
+1133	子图同构	subgraph isomorphism
+1134	递归矩阵	recursive matrix (R-MAT)
+1135	图处理系统	graph processing system
+1136	数据流图	dataflow graph
+1137	边切割	edge cut
+1138	点切割	vertex cut
+1139	主从架构	master-worker architecture
+1140	心跳	heartbeat
+1141	内存计算	in-memory computing
+1142	数据划分	data partitioning
+1143	延迟调度	delay scheduling
+1144	公平调度	fair scheduling
+1145	容量调度	capacity scheduling
+1146	分布式协调	distributed coordination
+1147	拖尾者	straggler
+1148	推测执行	speculative execution
+1613	数据处理	data processing
+1614	数据收集	data collection
+1625	数据摄取	data ingestion
+1626	数据访问	data access
+1627	数据传输	data transmission
+1628	数据交换	data exchange
+1629	数据交换模型	data exchange model
+1630	数据交互	data interaction
+1633	数据销毁	data destruction
+## 07.02.03 大数据管理 (54)
+1149	NoSQL	NoSQL
+1150	键值存储	Key–Value Store
+1151	宽列存储	Wide-Column Store
+1152	NewSQL	NewSQL
+1153	多模型 NoSQL 存储	Multimodel NoSQL Store
+1154	多库系统	Polystore
+1155	松耦合多库系统	Loosely Coupled Polystore
+1156	紧耦合多库系统	Tightly Coupled Polystore
+1157	混合多库系统	Hybrid Polystore
+1158	CAP 定理	CAP Theorem
+1159	横向扩展	Scale‑Out
+1160	冷热数据分层	Hot-Cold Data Tiering
+1161	事件溯源	Event Sourcing
+1162	Raft 协议	Raft Protocol
+1163	远程字典服务	Redis
+1164	ETL	Extract-Transform-Load
+1165	事件驱动架构	Event-driven architecture (EDA)
+1166	数据擦洗	Data scrubbing
+1167	乐观锁	Optimistic Locking
+1168	悲观锁	Pessimistic Locking
+1169	幂等性	Idempotency
+1170	拜占庭容错	Byzantine Fault Tolerance
+1171	查询优化器	Query Optimizer
+1172	水平分片	Horizontal Sharding
+1173	数据库建模	Database modeling
+1174	锚点建模	Anchor modeling
+1175	数据可观测性	Data observability
+1176	数据策展	Data curation
+1177	数据本地化	Data localization
+1178	共享无架构	Shared-Nothing Architecture
+1179	事件存储库	Event store
+1180	解耦式存储	Disaggregated storage
+1181	分布式哈希表	Distributed Hash Table (DHT)
+1182	数据留存策略	Data retention
+1183	数据流编程	Dataflow programming
+1184	联邦数据库系统	Federated database system
+1185	参考局部性	Locality of reference
+1186	高可用架构	High Availability Architecture
+1187	分布式锁	Distributed Lock
+1188	零信任架构	Zero Trust Architecture
+1189	分区容忍性	Partition Tolerance
+1190	代价模型	Cost Model
+1191	融合基础架构	Converged infrastructure
+1192	数据最小化原则	Data minimization
+1193	事件流处理	Event stream processing
+1194	向量时钟	Vector Clock
+1575	真实性	authenticity
+1576	可靠性	reliability
+1577	及时性	timeliness
+1578	可追溯性	traceability
+1579	包容性	inclusiveness
+1610	数据目录	data catalogue
+1611	数据集	dataset
+1612	开放数据集	open dataset
+## 07.02.04 大数据分析 (111)
+1195	模式挖掘	Pattern Mining
+1196	聚类分析	Clustering Analysis
+1197	分类分析	Classification Analysis
+1198	回归分析	Regression Analysis
+1199	异常检测	Anomaly Detection
+1200	联机事务处理	Online Transaction Processing (OLTP)
+1201	关联规则挖掘	Association Rule Mining
+1202	频繁项集挖掘	Frequent Itemset Mining
+1203	特征选择	Feature Selection
+1204	特征提取	Feature Extraction
+1205	矩阵分析	Matrix Analysis
+1206	非负矩阵分解	Non-negative Matrix Factorization
+1207	主成分分析	Principal Component Analysis
+1208	社区发现	Community Detection
+1209	图匹配	Graph Matching
+1210	异构图分析	Heterogeneous Graph Analysis
+1211	节点分类	Node Classification
+1212	链路预测	Link Prediction
+1213	图异常检测	Graph Anomaly Detection
+1214	子图检测	Subgraph Detection
+1215	超图分析	Hypergraph Analysis
+1216	图神经网络	Graph Neural Network (GNN)
+1217	时空聚类	Spatio-temporal Clustering
+1218	时空热点检测	Spatio-temporal Hotspot Detection
+1219	时空异常检测	Spatio-temporal Anomaly Detection
+1220	时空模式挖掘	Spatio-temporal Pattern Mining
+1221	轨迹挖掘	Trajectory Mining
+1222	时间序列聚类	Time Series Clustering
+1223	趋势建模	Trend Modeling
+1224	季节性建模	Seasonality Modeling
+1225	多变量时间序列预测	Multivariate Time Series Forecasting
+1226	序列模式挖掘	Sequential Pattern Mining
+1227	周期模式挖掘	Periodic Pattern Mining
+1228	对比模式挖掘	Contrast Pattern Mining
+1229	罕见模式挖掘	Rare Pattern Mining
+1230	文本分类	Text Classification
+1231	文本聚类	Text Clustering
+1232	情感分析	Sentiment Analysis
+1233	命名实体识别	Named Entity Recognition (NER)
+1234	文本生成	Text Generation
+1235	文本摘要	Text Summarization
+1236	文本匹配	Text Matching
+1237	分词	Word Segmentation
+1238	关键词抽取	Keyword Extraction
+1239	图像分类	Image Classification
+1240	图像分割	Image Segmentation
+1241	目标检测	Object Detection
+1242	图像生成	Image Generation
+1243	图像增强	Image Enhancement
+1244	关键帧提取	Keyframe Extraction
+1245	语音识别	Speech Recognition
+1246	情感识别	Emotion Recognition
+1247	音频事件检测	Audio Event Detection
+1248	音频分割	Audio Segmentation
+1249	舆情分析	Public Opinion Analysis
+1250	话题追踪	Topic Tracking
+1251	用户画像	User Profiling
+1252	协同过滤	Collaborative Filtering
+1253	虚假信息检测	Fake News Detection
+1254	多模态表示学习	Multimodal Representation Learning
+1255	图文匹配	Image-Text Matching
+1256	跨模态检索	Cross-modal Retrieval
+1257	多模态情感分析	Multimodal Sentiment Analysis
+1258	多模态融合	Multimodal Fusion
+1259	因果发现	Causal Discovery
+1260	相关性分析	Correlation Analysis
+1261	偏相关分析	Partial Correlation Analysis
+1262	格兰杰因果分析	Granger Causality Analysis
+1263	反事实推断	Counterfactual Inference
+1264	因果贝叶斯网络	Causal Bayesian Network
+1265	自监督学习	Self-supervised Learning
+1266	半监督学习	Semi-supervised Learning
+1267	弱监督学习	Weakly-supervised Learning
+1268	多任务学习	Multi-task Learning
+1269	迁移学习	Transfer Learning
+1270	多标签学习	Multi-label Learning
+1271	增量学习	Incremental Learning
+1272	在线学习	Online Learning
+1273	主动学习	Active Learning
+1274	流式学习	Stream Learning
+1275	联邦学习	Federated Learning
+1276	排序学习	Learning to Rank
+1277	持续学习	Continual Learning
+1278	检索增强生成	Retrieval-augmented Generation (RAG)
+1279	实时计算引擎	Real-time Computing Engine
+1280	数据可视分析	Visual Analytics
+1281	大数据分析系统	Big Data Analytics System
+1282	实时数据分析系统	Real-time Data Analytics System
+1283	批流一体系统	Unified Batch-Stream System
+1284	边缘分析系统	Edge Analytics System
+1285	数据调度系统	Data Scheduling System
+1286	动态资源调度器	Dynamic Resource Scheduler
+1287	云计算平台	Cloud Computing Platform
+1288	有向无环图调度	Directed Acyclic Graph Scheduling
+1289	近似查询处理	Approximate Query Processing
+1290	数据血缘追踪	Data Lineage Tracking
+1291	A/B测试	A/B Testing
+1292	湖仓一体	Data Lakehouse
+1615	数据分析	data analysis
+1616	数据挖掘	data mining
+1617	数据特征	data characteristic
+1618	数据特征层次	data characteristic hierarchy
+1620	数据标注	data annotation
+1621	数据标签	data label
+1622	标识符	identifier
+1623	直接标识符	direct identifier
+1624	准标识符	quasi-identifier
+1634	机器学习	machine learning
+1635	知识图谱	knowledge graph
+1636	大模型	large model
+1662	数据标注产业	data annotation industry
+## 07.02.05 大数据治理 (94)
+1293	数据合规	Data Compliance
+1294	元数据管理	metadata management
+1295	数据管家	data stewardship
+1296	数据生命周期	data lifecycle
+1297	数据血缘	data lineage
+1298	隐私影响评估	privacy impact assessment (PIA)
+1299	数据审计	data audit
+1300	数据分类	data classification
+1301	数据加密	data encryption
+1302	访问控制	access control
+1303	数据市场	data marketplace
+1304	数据治理委员会	data governance council
+1305	数据治理生命周期	data governance lifecycle
+1306	业务元数据	business metadata
+1307	技术元数据	technical metadata
+1308	操作元数据	operational metadata
+1309	数据质量维度	data quality dimensions
+1310	数据质量规则	data quality rule
+1311	数据质量评估	data quality assessment
+1312	数据清洗	data cleaning
+1313	数据修复	data repair
+1314	数据生命周期管理	data lifecycle management
+1315	数据要素	data element
+1316	数据质量评价	data quality evaluation
+1317	数据标准	data standard
+1318	参考数据	reference data
+1319	数据时效性	data timeliness
+1320	数据规范性	data conformity
+1321	数据可访问性	data accessibility
+1322	数据可用性	data availability
+1323	数据真值	data truth
+1324	实体统一性	entity identity
+1325	量质融合管理	quality-quantity fusion management
+1326	数据错误检测与修复	data error detection and repair
+1327	数据质量表达机理	data quality expression mechanism
+1328	数据依赖挖掘	data dependency mining
+1329	实体识别	entity resolution
+1330	数据发现	data discovery
+1331	数据扩充	data expansion
+1332	数据增强	data augmentation
+1333	劣质数据	dirty data
+1334	多源数据融合	multi-source data fusion
+1335	数据准备	data preparation
+1336	数据准备管道构建	data preparation pipeline construction
+1337	数据孤岛	data silo
+1338	数据互操作	data interoperability
+1339	数据安全管理	data security management
+1340	数据基础设施	data infrastructure
+1341	高质量数据集	high-quality dataset
+1342	数据资产	data asset
+1343	数据准确性	data accuracy
+1344	主数据	master data
+1345	主数据管理	master data management
+1346	数据溯源	data provenance
+1347	数据分级	data grading
+1348	数据确权	data rights attribution
+1349	数据所有者	data owner
+1350	数据治理指标	data governance metrics
+1351	数据治理流程	data governance process
+1352	数据治理成熟度评估	data governance maturity assessment
+1353	数据可用不可见	data available but invisible
+1354	数据共享	data sharing
+1355	数据开放	data opening
+1356	数据交易	data transaction
+1357	数据要素化	data elementization
+1358	数据资产化	data assetization
+1359	数据入表	data asset recognition
+1360	数据伦理	data ethics
+1361	数据产品	data product
+1362	数据剖析	data profiling
+1568	数据流通	data circulation
+1598	公共数据资源	public data resources
+1637	数据流通环境	data circulating environment
+1638	数据产权	data property rights
+1639	数据持有权	data holding rights
+1640	数据使用权	data use rights
+1641	数据经营权	data operation rights
+1642	数据产权登记	data property rights registration
+1643	数据产权登记机构	data property rights registration authority
+1644	数据产权登记平台	data property rights registration system
+1645	公共数据资源登记主体	public data resources registration entity
+1646	公共数据资源授权运营	authorized operation of public data resources
+1647	数据流通服务机构	data circulation service agency
+1648	数据交易所	data exchange center
+1649	数据流通服务平台企业	data circulation service platform enterprise
+1650	数据商	data vendor
+1652	数据供方	data supplier
+1653	数据需方	data demander
+1654	数据交易额	data transaction volume
+1656	数据交易撮合	data trading brokerage
+1657	数据交付	data delivery
+1658	数据交付平台	data delivery platform
+1659	数据跨境流通	cross-border data circulation
+1660	数据跨境流出	cross-border data outflow
+## 07.02.06 大数据应用 (212)
+1363	虚拟数据库	virtual database
+1364	群件	groupware
+1365	数据库自管理技术	self-management technology in database
+1366	图挖掘	graph mining
+1367	文本数据挖掘	text data mining
+1368	特定处理	ad hoc processing
+1369	标注	annotation
+1370	关联规则	association rule
+1371	点击流数据	clickstream data
+1372	云数据管理	cloud Data management
+1373	协同系统	collaborative system
+1374	压缩的频繁模式	compressed frequent pattern
+1375	概念漂移	concept drifting
+1376	情景	context
+1377	情景知晓	context awareness
+1378	情景化	contextualization
+1379	爬取	crawling
+1380	可信性	credibility
+1381	数据分发	data dissemination
+1382	数据融合	data fusion
+1383	数据集成	data integration
+1384	桌面搜索	desktop search
+1385	降维	dimensionality reduction
+1386	文档聚类	document clustering
+1387	不活跃数据	dormant data
+1388	重复检测	duplication detection
+1389	实体消解	entity resolution
+1390	实体搜索	entity search
+1391	事件检测	event detection
+1392	抽取、转换、装载方法	extract transformation load method, ETL method
+1393	F1指数	F1 measure
+1394	假阴性	false negative
+1395	假阳性	false positive
+1396	聚焦抓取	focused crawling
+1397	频繁模式	frequent pattern
+1398	基于频繁模式的分类	frequent pattern-based classification
+1399	信息集成	information integration
+1400	传感器网络内部数据集成	in-network sensor data integration
+1401	冲突数据集成	integrating conflicting data
+1402	反文档频率	inverse document frequency, IDF
+1403	挖掘偏好	mining preference
+1404	移动搜索	mobile search
+1405	命名实体抽取	named entity extraction
+1406	n长度子串	n-gram
+1407	观点挖掘	opinion mining
+1408	对等网络搜索	peer-to-peer search
+1409	页面排序算法	PageRank
+1410	个性化	personalization
+1411	个性化搜索	personalized search
+1412	射频识别数据	radio frequency identification data, RFID data
+1413	随机游走模型	random walk model
+1414	排序	ranking
+1415	查询源	query source
+1416	推荐系统	recommender system
+1417	记录链接	record linkage
+1418	路网	road network
+1419	序列数据挖掘	sequence data mining
+1420	序列模式	sequential pattern
+1421	数据项频率	term frequency, TF
+1422	数据项加权	term weighting
+1423	叙词表	thesaurus
+1424	时间序列数据挖掘	time series data mining
+1425	主题检测	topic detection
+1426	主题检测与跟踪	topic detection and tracking, TDT
+1427	主题提取	topic distillation
+1428	科学数据库	scientific databases
+1429	用户反馈	user feedback
+1430	万维网社区	Web community
+1431	万维网数据抽取	Web data extraction
+1432	万维网数据管理	Web data management
+1433	万维网挖掘	Web mining
+1434	万维网搜索	Web search
+1435	万维网搜索引擎	Web search engine
+1436	万维网使用挖掘	Web usage mining
+1437	用户轮廓数据	user profile
+1438	万维网包装器	Web wrapper
+1439	表面万维网	surface Web
+1440	深度万维网	deep Web
+1441	深度网络搜索	deep Web search
+1442	Java包装器	Java wrapper
+1443	XML基准测试程序	XML benchmark
+1444	.NET系列中间件	.NET middle-ware
+1445	活动服务器页面	active server pages, ASP
+1446	ActiveX数据对象	ActiveX data object, ADO
+1447	基准测试	benchmarking
+1448	客户-服务器应用开发工具	client-server application development tools
+1449	浏览器-服务器应用开发工具	browser-server application development tools
+1450	可调用语句	callable statement
+1451	社会信息系统	social information systems
+1452	万维网信息系统	Web information systems
+1453	分布对象中间件CORBA	CORBAmiddleware
+1454	数据访问对象	data access object, DAO
+1455	数据集成中间件	data integration middleware
+1456	数据外包	data outsourcing
+1457	数据需求分析	data requirements analysis
+1458	数据服务	data service
+1459	数据可视化	data visualization
+1460	数据仓库分析	data warehouse analysis
+1461	数据库应用分析	database application analysis
+1462	数据库应用体系结构	database application architecture
+1463	数据库应用开发工具	database application development tools
+1464	数据库应用编程接口	database application programming interface, DBA- PI
+1465	数据库即服务	database as a service, DaaS
+1466	数据库中间件	database middleware
+1467	数据库外包	database outsourcing
+1468	企业应用集成中间件	enterprise application integration middleware
+1469	企业内容管理	enterprise content management
+1470	科学工作流	scientific workflow
+1471	智能信息集成	intelligent information integration
+1472	J2EE应用服务器	J2EE application server
+1473	Java数据库互连	Java database connectivity, JDBC
+1474	Java服务器页面	Java server pages, JSP
+1475	动态网页	dynamic Web page
+1476	对象链接嵌入数据库	object linking and embedding database, OLE DB
+1477	开放式数据库互连	open data data-base connectivity, ODBC
+1478	页面超文本预处理器	page hyper-text preprocessor, PHP
+1479	对等体系结构	peer-to-peer architecture
+1480	对等系统	peer-to-peer system
+1481	性能基准测试	performance bench-mark
+1482	性能调优	performance optimization, performance tuning
+1483	发布/订阅	publish/subscribe
+1484	发布/订阅系统	publish/subscribe system
+1485	远程数据库访问	remote database access, RDA
+1486	螺旋式开发	spiral development
+1487	系统开发生命周期	system development life cycle, SDLC
+1488	系统流图	system flow diagram
+1489	万维网服务中间件	Web service middleware
+1490	链接数据	linked data
+1491	链接开放数据	linked open data
+1492	面向对象数据库分析	object-oriented database analysis
+1493	多租户	multi-tenancy
+1494	从数据中发现知识	knowledge discovery from data, KDD
+1495	知识地图	knowledge map
+1496	数据血统关联	data lineage relevance
+1497	链接分析	link analysis
+1498	位置相关的数据	location-dependent data, LDD
+1499	数据混合	mashup
+1500	平均精度	mean average precision
+1501	多面搜索	faceted search
+1502	关键字检索	keyword search
+1503	垂直搜索	vertical search
+1504	视频搜索	video search
+1505	低代码数据库工具	low-code database tools
+1506	数据孪生	data twin
+1507	实时数据流	real-time data stream
+1508	数据库可观察性	database observability
+1509	开源数据库即产品	open source database as a product
+1510	社区驱动数据库	community-driven database
+1511	数据产品化	data productization
+1512	数据质量即服务	data quality as a service, DQaaS
+1513	数据货币化	data monetization
+1514	数据蒸馏	data distillation
+1515	包装器	wrapper
+1516	XML简单应用程序接口	simple API for XML, SAX
+1517	RESTful数据库	RESTful database
+1518	自调优数据库系统	self-tuning database system
+1519	大语言模型	Large Language Model
+1520	客户画像	Customer Profiling
+1521	风险管理	Risk Management
+1522	供应链优化	Supply Chain Optimization
+1523	动态定价	Dynamic Pricing
+1524	智能客服	Intelligent Customer Service
+1525	智能电网	Smart Grid
+1526	天网工程	China Digital Space
+1527	疫情地图	Epidemic map
+1528	网络安全分析	Cyber Security Analysis
+1529	用户行为分析	User Behavior Analytics
+1530	社交网络分析	Social Network Analytics
+1531	数字孪生	Digital Twin
+1532	隐私计算平台	Privacy-Preserving Computation Platform
+1533	合成数据生成	Synthetic Data Generation
+1534	差分隐私网关	Differential Privacy Gateway
+1535	模型漂移检测	Model Drift Detection
+1536	预测医疗保健分析	Predictive health care analytics
+1537	实时城市交通管理	Real-time urban traffic management
+1538	通用大模型	General large model
+1539	垂直领域大模型	Vertical domain large model
+1540	隐私增强	Privacy enhancement
+1541	自动化合规	Automated compliance
+1542	抗量子加密	Quantum-resistant encryption
+1543	大数据偏见检测	Big data bias detection
+1544	信任风险管理	Trust Risk Management
+1545	混合数据湖	Hybrid data lake
+1546	内存数据织物	Memory data fabric
+1547	代理式操作	Agent-based operation
+1548	元宇宙数据融合	Metaverse data fusion
+1549	生成式数据增强	Generative data augmentation
+1550	6G驱动实时流	6G-driven real-time streaming
+1551	分布式边缘湖	Distributed edge lake
+1552	混合边缘云分析	Hybrid edge cloud analysis
+1553	纳米级数据处理	Nanoscale data processing
+1554	自适应流优化	Adaptive flow optimization
+1555	零知识证明	Zero knowledge proof
+1556	区块链隐私沙箱	Blockchain Privacy sandbox
+1557	隐私预算管理	Privacy Budget management
+1558	碳足迹数据追踪	Carbon footprint data tracking
+1559	文化遗产数字化	Digitalization of cultural heritage
+1560	生态足迹分析	Ecological footprint analysis
+1561	社会韧性指标	Indicators of social resilience
+1562	博物馆虚拟分析	Museums virtual analysis
+1571	数字经济	digital economy
+1572	数字产业化	digital industrialization
+1573	产业数字化	industrial digitization
+1631	数据应用	data application
+1632	数据运营	data operations
+1661	数字产业集群	digital industry cluster
+1663	数据标注人员	data labeler
+1664	数据要素市场化配置	market-oriented allocation of data factor
+1665	应用场景	application scenario
+1666	城市全域数字化转型	citywide digital transformation
+1667	智慧城市	smart city
+1668	数字消费	digital consumption
